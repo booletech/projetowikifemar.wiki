@@ -38,7 +38,7 @@ Bem-vindo à documentação do **Rationalis**, o sistema ERP interno da FEMAR qu
 
 <div style="text-align:center; margin:30px 0;">
   <p style="font-size:14px; color:#555;">
-    Última atualização: <em>DD/MM/AAAA</em>
+    Última atualização: <em>12/03/2025</em>
   </p>
 </div>
 
