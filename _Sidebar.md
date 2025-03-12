@@ -1,4 +1,3 @@
-* [Apresentação](Apresentacao)
 * [Acesso](Acesso)
 * [Projeto](Projeto)
   * [3.1 Detalhar Projeto](Projeto/Detalhar_Projeto)
