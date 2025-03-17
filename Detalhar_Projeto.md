@@ -1,1 +1,0 @@
-### Teste detalhar projeto
